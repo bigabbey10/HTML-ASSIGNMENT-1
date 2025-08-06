@@ -1,0 +1,11 @@
+*{
+    color: black
+}
+/* body{
+   background-color: rgba(176, 65, 65, 0.5)
+} */
+ body{
+    background-image:url("./image/bg.jpg");
+    background-size: cover; 
+    background-position: bottom;
+ }
